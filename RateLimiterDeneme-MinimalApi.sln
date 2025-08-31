@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RateLimiterDeneme-MinimalApi", "RateLimiterDeneme-MinimalApi.csproj", "{0B2D6E65-F2DF-437D-BB55-93EE8E110642}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0B2D6E65-F2DF-437D-BB55-93EE8E110642}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B2D6E65-F2DF-437D-BB55-93EE8E110642}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B2D6E65-F2DF-437D-BB55-93EE8E110642}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B2D6E65-F2DF-437D-BB55-93EE8E110642}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {16B37915-4709-47C9-8850-4DE9794EE7B1}
+	EndGlobalSection
+EndGlobal
